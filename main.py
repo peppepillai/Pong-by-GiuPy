@@ -2,7 +2,6 @@ from turtle import Screen
 import time
 from ball import Ball
 from score import Scoreboard
-from tiles import FirstTile,SecondTile
 from tile import Tile
 
 
